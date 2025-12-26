@@ -1,0 +1,50 @@
+
+.main{
+    height: auto;
+    width: 100%;
+    padding: 20px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+
+}
+.card{
+    height: auto;
+    width: 200px;
+    background-color: aliceblue;
+    padding: 10px;
+
+}
+.cart{
+    height: auto;
+    width: 300px;
+    padding: 20px;
+    border: 1px solid black;
+    
+}
+.cart div{
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    
+}
+.total{
+    height: auto;
+    width: 300px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(192, 197, 199);
+
+}
+.cartinner{
+    
+    border-bottom: 1px solid black;
+}
